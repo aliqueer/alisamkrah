@@ -1,0 +1,6 @@
+{
+  "name": "مركز سمكرة ودهان السيارات",
+  "description": "موقع متخصص في خدمات سمكرة ودهان السيارات بالأفران الحرارية مع تتبع الإصلاح وحاسبة تكلفة وزري اتصال وواتساب",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
